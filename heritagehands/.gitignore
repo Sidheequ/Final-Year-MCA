@@ -1,5 +1,5 @@
-
-.env
+# environment variables
+env
 # dependencies
 /node_modules
 server
